@@ -7,6 +7,15 @@ mainid: "portfolio"
 
 A summary of selected projects, planned, present and past.
 
+## Hillbrow
+
+(Planning.)
+
+{{< svg "/portfolio/images/hillbrow/hillbrow.svg" "png" >}}
+
+Planned pilot farm and weather station located at The Mills' Place, Brooktondale New York.
+
+
 ## 'Emily Mills' Rosemary
 
 [github.com/ajsmith607/emilymillsrosemary](https://github.com/ajsmith607/emilymillsrosemary)
@@ -14,7 +23,7 @@ A summary of selected projects, planned, present and past.
 
 (Planning.)
 
-{{< figure src="/portfolio/images/emily-mills-rosemary/screenshot.png" width="500" class="image" >}}
+{{< figure src="/portfolio/images/emily-mills-rosemary/screenshot.png" width="800" class="image" >}}
 
 A proposed project to selectively breed a distinctly new rosemary variety that is USDA zone 5 cold-hardy. 
 
@@ -24,7 +33,7 @@ A proposed project to selectively breed a distinctly new rosemary variety that i
 
 {{< svg "/portfolio/images/berry-yard/berryard.svg" "png" >}}
 
-Logo concept for naturally fermented herbaceous wine, produced from local, organically grown blackberries. My original concept and design.
+Logo concept for wild fermented wine made from local, organically grown blackberries. My original concept and design.
 
 
 ## Deedmapify 
