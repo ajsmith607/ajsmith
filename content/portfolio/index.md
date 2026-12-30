@@ -7,6 +7,17 @@ mainid: "portfolio"
 
 A summary of selected projects, planned, present and past.
 
+## Sage
+
+[sage.gallery](https://sage.gallery)<br>
+[github.com/ajsmith607/sage](https://github.com/ajsmith607/sage)
+
+{{< figure src="/portfolio/images/sage/screenshot.png" width="800" class="image" >}}
+
+SVG Authoring and Gallery Environment.
+
+An integrated studio environment and a growing gallery of minimalist geometric art composed by hand using SVG, CSS, and Javascript. 
+
 ## Hillbrow
 
 (Planning.)
